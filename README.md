@@ -1,55 +1,29 @@
-# SVS Construction & Consultancy Website
+# SVS Construction & Consultancy
 
-A static HTML/CSS/Vanilla JS website decoupled into JSON content files (`/content/`) so that all text and images can be edited by a non-technical client using **Pages CMS** and hosted for free on **GitHub Pages**.
+**We build tomorrow.**
 
-## Project Structure
+SVS Construction & Consultancy is a civil engineering and construction consultancy firm based in Madurai, Tamil Nadu, delivering end-to-end residential, commercial, and corporate turnkey solutions.
 
-- `index.html` — Page structure and lightbox modal container
-- `styles-blue.css` — Original luxury gold & royal-blue styling (unchanged)
-- `script.js` — Fetches `/content/*.json`, renders all sections, initializes sliders/observers/cursor, and powers the project gallery lightbox
-- `content/` — Editable JSON content files:
-  - `site.json` (navbar, contact, social links, animated stats counter, footer)
-  - `hero.json` (hero slides)
-  - `about.json` (about section & feature cards)
-  - `services.json` (9 service cards)
-  - `projects.json` (featured projects with cover image, grid size, and `galleryImages` array)
-  - `testimonials.json` (client reviews)
-  - `why-us.json` (work strategy & core values)
-- `assets/uploads/` — Media folder for images uploaded through Pages CMS
-- `.pages.yml` — Pages CMS configuration mapping all JSON fields to user-friendly form inputs
+## What We Do
 
-## Deploying to GitHub Pages
+- **Design & Planning** — 2D floor plans, architectural drafting, 3D elevation renderings, and structural engineering designs
+- **Turnkey Construction** — Full-scale residential and commercial civil execution
+- **Quality Assurance & QC** — Material verification, site testing protocols, and structural safety audits
+- **Corporate Interiors** — Turnkey office fit-outs, executive cabins, workstations, and acoustic ceilings
+- **Interior & Exterior Work** — Custom woodwork, fluted wall louvers, lighting layouts, and modern facade styling
+- **Plot & Plan Approval** — Municipal building plan sanctions, DTCP documentation, and statutory clearances
+- **Remodeling & Renovation** — Structural repairs and modern space upgrades
+- **Building Maintenance** — Structural health inspections, waterproofing, and facility care
+- **Construction Consultancy** — BOQ cost estimation, material guidance, and project timeline management
 
-1. Push this repository to GitHub (e.g. `main` branch).
-2. Open the repository **Settings** → **Pages**.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-4. Select your branch (e.g. `main`) and folder **`/ (root)`**, then click **Save**.
-5. GitHub will publish your site at `https://<username>.github.io/<repo-name>/`.
+## Contact Us
 
-## Connecting Pages CMS (Free Git-Based CMS)
+- **Phone / WhatsApp:** +91 86677 69568
+- **Email:** SVSconstructionofficial@gmail.com
+- **Office:** 301/1, West Masi Street, Madurai - 625001, Tamil Nadu
 
-1. Go to [https://pagescms.org](https://pagescms.org) and sign in with your GitHub account.
-2. Select this repository and branch (`main`).
-3. Pages CMS will automatically detect `.pages.yml` and display all editable sections in the sidebar:
-   - **Site Settings & Contact**
-   - **Hero Slider**
-   - **About Section**
-   - **Services**
-   - **Featured Projects** (supports drag-and-drop image uploads into `assets/uploads/` and repeatable gallery images for the lightbox)
-   - **Testimonials**
-   - **Why Choose Us**
-4. Any change saved in Pages CMS commits directly to GitHub and automatically updates your live GitHub Pages site within a minute.
+## Connect With Us
 
-## Local Preview
-
-Because `script.js` uses `fetch('content/*.json')`, preview the site using a local HTTP server instead of opening `index.html` directly via `file://`:
-
-```bash
-npx serve .
-```
-
-or with Python:
-
-```bash
-python -m http.server 8000
-```
+- **YouTube:** [SVS Construction & Consultancy](https://www.youtube.com/@svsconstructionconsultancy)
+- **Instagram:** [@svs_constructions_interiors](https://www.instagram.com/svs_constructions_interiors/)
+- **Facebook:** [SVS Construction & Consultants](https://www.facebook.com/p/SVS-construction-consultants-100063596930303/)
