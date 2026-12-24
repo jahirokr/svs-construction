@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVS Construction & Consultancy - We build tomorrow</title>
+    <link rel="icon" type="image/jpeg" href="logo.png">
+    <link rel="shortcut icon" type="image/jpeg" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="stylesheet" href="styles-blue.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="logo-animation">
+                <img src="logo.png" alt="SVS Construction & Consultancy Logo" class="logo-letter">
+            </div>
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-text" id="nav-brand-name">SVS Construction & Consultancy</span>
+                </div>
+                <div class="nav-links" id="nav-links">
+                    <!-- Populated dynamically from content/site.json -->
+                </div>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-left" id="hero-slides-container">
+                <!-- Populated dynamically from content/hero.json -->
+            </div>
+
+            <div class="hero-right">
+                <div class="hero-image-wrapper" id="hero-images-container">
+                    <!-- Populated dynamically from content/hero.json -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="hero-slider-controls" id="hero-slider-dots">
+            <!-- Populated dynamically from content/hero.json -->
+        </div>
+
+        <!-- Animated Background Lines -->
+        <div class="hero-background-lines">
+            <div class="vertical-line" style="left: 10%;"></div>
+            <div class="vertical-line" style="left: 20%;"></div>
+            <div class="vertical-line" style="left: 30%;"></div>
+            <div class="vertical-line" style="left: 40%;"></div>
+            <div class="vertical-line" style="left: 50%;"></div>
+            <div class="vertical-line" style="left: 60%;"></div>
+            <div class="vertical-line" style="left: 70%;"></div>
+            <div class="vertical-line" style="left: 80%;"></div>
+            <div class="vertical-line" style="left: 90%;"></div>
+        </div>
+
+        <div class="hero-decorative-elements">
+            <div class="deco-circle deco-1"></div>
+            <div class="deco-circle deco-2"></div>
+            <div class="deco-line deco-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-background-text">ABOUT</div>
+
+        <div class="about-decorative">
+            <div class="about-deco-circle"></div>
+            <div class="about-deco-line"></div>
+        </div>
+
+        <div class="container">
+            <div class="about-header" data-scroll-fade>
+                <div class="section-label centered">
+                    <span class="label-line"></span>
+                    <span class="label-text" id="about-label">About Excellence</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="about-main-title">
+                    <span class="title-line" id="about-title-line1">Crafting Architectural</span>
+                    <span class="title-line highlight" id="about-title-highlight">Masterpieces</span>
+                </h2>
+            </div>
+
+            <div class="about-content-grid">
+                <!-- Left Column - Image & Stats -->
+                <div class="about-visual-column" data-scroll-fade>
+                    <div class="about-image-container">
+                        <div class="about-main-image">
+                            <img id="about-image" src="" alt="SVS Construction Project">
+                            <div class="image-overlay-gold"></div>
+                        </div>
+                        <div class="floating-number" id="about-experience-badge">5+</div>
+                    </div>
+
+                    <div class="about-stats-row" id="about-stats-row">
+                        <!-- Populated dynamically from content/about.json -->
+                    </div>
+                </div>
+
+                <!-- Right Column - Content -->
+                <div class="about-text-column" data-scroll-fade>
+                    <div class="about-intro">
+                        <p class="intro-text" id="about-intro-text"></p>
+                    </div>
+
+                    <div class="about-features-grid" id="about-features-grid">
+                        <!-- Populated dynamically from content/about.json -->
+                    </div>
+
+                    <div class="about-cta-section">
+                        <a href="#projects" class="btn-primary btn-large" id="about-cta-btn">Explore Our Work</a>
+                        <div class="about-quote">
+                            <i class="fas fa-quote-left"></i>
+                            <p id="about-quote-text"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="services-background-text">SERVICES</div>
+
+        <div class="services-decorative">
+            <div class="services-deco-circle"></div>
+            <div class="services-deco-line"></div>
+        </div>
+
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label centered">
+                    <span class="label-line"></span>
+                    <span class="label-text" id="services-label">Our Services</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title centered" id="services-title">Comprehensive Construction & Consultancy Solutions</h2>
+                <p class="section-description" id="services-description"></p>
+            </div>
+            <div class="services-grid" id="services-grid">
+                <!-- Populated dynamically from content/services.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-background-image"></div>
+        <div class="stats-overlay"></div>
+
+        <div class="container">
+            <div class="stats-grid" id="stats-grid">
+                <!-- Populated dynamically from content/site.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="projects-background-text">WORK</div>
+
+        <div class="container">
+            <div class="section-header" data-scroll-fade>
+                <div class="section-label centered">
+                    <span class="label-line"></span>
+                    <span class="label-text" id="projects-label">Portfolio Excellence</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title centered">
+                    <span class="title-line" id="projects-title-line1">Our Featured</span>
+                    <span class="title-line highlight" id="projects-title-highlight">Projects</span>
+                </h2>
+                <p class="section-description" id="projects-description"></p>
+            </div>
+
+            <div class="portfolio-masonry" id="portfolio-masonry">
+                <!-- Populated dynamically from content/projects.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-background-text">TESTIMONIALS</div>
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label centered">
+                    <span class="label-line"></span>
+                    <span class="label-text" id="testimonials-label">Testimonials</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title centered" id="testimonials-title">What Our Clients Say</h2>
+                <p class="section-description" id="testimonials-description"></p>
+            </div>
+            <div class="testimonials-slider-wrapper">
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <!-- Populated dynamically from content/testimonials.json -->
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="slider-dots" id="testimonials-dots">
+                    <!-- Populated dynamically from content/testimonials.json -->
+                </div>
+                <button class="slider-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us" id="why-choose">
+        <div class="why-background-text">WHY US</div>
+
+        <div class="container">
+            <div class="section-header" data-scroll-fade>
+                <div class="section-label centered">
+                    <span class="label-line"></span>
+                    <span class="label-text" id="why-label">Why Choose Us</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title centered">
+                    <span class="title-line" id="why-title-line1">Our Values and</span>
+                    <span class="title-line highlight" id="why-title-highlight">Mission</span>
+                </h2>
+                <p class="section-description" id="why-description"></p>
+            </div>
+
+            <div class="why-content-wrapper">
+                <!-- Work Strategy Box -->
+                <div class="why-strategy-box" data-scroll-fade>
+                    <div class="strategy-icon-wrapper">
+                        <i id="why-strategy-icon" class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="strategy-title" id="why-strategy-title">Work Strategy</h3>
+                    <p class="strategy-description" id="why-strategy-description"></p>
+                </div>
+
+                <!-- Features Grid -->
+                <div class="why-features-grid" id="why-features-grid">
+                    <!-- Populated dynamically from content/why-us.json -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-background-text">CONTACT</div>
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="section-label">
+                        <span class="label-line"></span>
+                        <span class="label-text" id="contact-label">Get In Touch</span>
+                    </div>
+                    <h2 class="section-title" id="contact-title">Let's Discuss Your Next Project</h2>
+                    <p class="contact-description" id="contact-description"></p>
+                    <div class="contact-details" id="contact-details">
+                        <!-- Populated dynamically from content/site.json -->
+                    </div>
+                    <div class="social-links" id="social-links">
+                        <!-- Populated dynamically from content/site.json -->
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <div class="whatsapp-cta-card">
+                        <div class="whatsapp-cta-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3 class="whatsapp-cta-title">Start a Conversation</h3>
+                        <p class="whatsapp-cta-text">
+                            Have a residential, commercial, or renovation project in mind? Message us directly on WhatsApp for quick consultations, plans, and quotes.
+                        </p>
+                        <a href="https://wa.me/918667769568" class="btn-whatsapp-large" id="contact-whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Connect with WhatsApp</span>
+                        </a>
+                        <div class="whatsapp-cta-meta">
+                            <span><i class="fas fa-clock"></i> Fast Response</span>
+                            <span><i class="fas fa-check-circle"></i> Free Consultation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img id="footer-logo-img" src="logo.png" alt="SVS Construction & Consultancy Logo" class="footer-logo-image">
+                        <span class="logo-text" id="footer-brand-name">SVS Construction & Consultancy</span>
+                    </div>
+                    <p class="footer-description" id="footer-description"></p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title" id="footer-quick-title">Quick Links</h4>
+                    <ul class="footer-links" id="footer-quick-links">
+                        <!-- Populated dynamically from content/site.json -->
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title" id="footer-services-title">Services</h4>
+                    <ul class="footer-links" id="footer-service-links">
+                        <!-- Populated dynamically from content/site.json -->
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright" id="footer-copyright">© 2026 SVS Construction & Consultancy. All Rights Reserved.</p>
+                <div class="footer-bottom-links" id="footer-bottom-links">
+                    <!-- Populated dynamically from content/site.json -->
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/918667769568" class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Project Gallery Lightbox Modal -->
+    <div class="project-lightbox" id="projectLightbox" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+        <div class="lightbox-dialog">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="lightbox-header">
+                <span class="lightbox-number" id="lightboxNumber">01</span>
+                <div>
+                    <h3 class="lightbox-title" id="lightboxTitle">Project Title</h3>
+                    <p class="lightbox-category" id="lightboxCategory">Category</p>
+                </div>
+            </div>
+            <div class="lightbox-stage">
+                <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <img id="lightboxImage" src="" alt="Project image">
+                <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="lightbox-footer">
+                <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

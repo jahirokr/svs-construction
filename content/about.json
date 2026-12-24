@@ -1,0 +1,50 @@
+{
+  "sectionLabel": "About Excellence",
+  "titleLine1": "Crafting Architectural",
+  "titleHighlight": "Masterpieces",
+  "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
+  "imageAlt": "SVS Construction Project",
+  "experienceBadge": "5+",
+  "stats": [
+    {
+      "icon": "fas fa-award",
+      "value": "50+",
+      "label": "Projects"
+    },
+    {
+      "icon": "fas fa-users",
+      "value": "100%",
+      "label": "Satisfaction"
+    }
+  ],
+  "introText": "A warm welcome to SVS Construction & Consultancy. We are a premier civil engineering and construction consultancy firm specializing in complete residential, commercial, and corporate turnkey solutions. From initial architectural design and 2D/3D planning to statutory plot/plan approvals, structural execution under strict QA/QC standards, corporate interior fit-outs, remodeling, and long-term property maintenance, we deliver end-to-end reliability. Our experienced engineers and project managers ensure uncompromised structural integrity, top-tier material selection, and timely project delivery on every build.",
+  "features": [
+    {
+      "number": "01",
+      "icon": "fas fa-hard-hat",
+      "title": "RESIDENTIAL CONSTRUCTION",
+      "description": "Civil execution backed by rigorous QA/QC protocols"
+    },
+    {
+      "number": "03",
+      "icon": "fas fa-briefcase",
+      "title": "CORPORATE & INTERIORS",
+      "description": "Company fit-outs, custom carpentry & exterior finishes"
+    },
+    {
+      "number": "02",
+      "icon": "fas fa-drafting-compass",
+      "title": "DESIGN & APPROVALS",
+      "description": "Architectural planning & legal plot/plan sanctions"
+    },
+    {
+      "number": "04",
+      "icon": "fas fa-handshake",
+      "title": "CONSULTANCY & CARE",
+      "description": "BOQ estimation, remodeling & building maintenance"
+    }
+  ],
+  "ctaLabel": "Explore Our Work",
+  "ctaHref": "#projects",
+  "quote": "Building legacies with unyielding engineering precision and total quality control"
+}

@@ -1,0 +1,258 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+  extensions: [jpg, jpeg, png, webp, gif, svg]
+
+content:
+  - name: site
+    label: Site Settings & Contact
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: siteTitle, label: Browser Tab Title, type: string }
+      - { name: brandName, label: Brand Name, type: string }
+      - { name: logo, label: Logo Image, type: image }
+      - name: navLinks
+        label: Navigation Links
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Link Text, type: string }
+          - { name: href, label: Section Anchor (e.g. #about), type: string }
+      - name: contact
+        label: Contact Details
+        type: object
+        fields:
+          - { name: sectionLabel, label: Section Label, type: string }
+          - { name: sectionTitle, label: Section Title, type: string }
+          - { name: description, label: Description, type: text }
+          - { name: phone, label: Phone Number, type: string }
+          - { name: whatsappNumber, label: WhatsApp Number (digits only, with country code), type: string }
+          - { name: email, label: Email Address, type: string }
+          - { name: officeName, label: Office Name, type: string }
+          - { name: address, label: Office Address, type: text }
+      - name: socialLinks
+        label: Social Media Links
+        type: object
+        list: true
+        fields:
+          - { name: platform, label: Platform Name, type: string }
+          - { name: icon, label: FontAwesome Icon Class, type: string }
+          - { name: url, label: Profile URL, type: string }
+      - name: statsSection
+        label: Animated Counter Stats
+        type: object
+        list: true
+        fields:
+          - { name: icon, label: FontAwesome Icon Class, type: string }
+          - { name: target, label: Target Number, type: number }
+          - { name: suffix, label: Suffix (e.g. + or %), type: string }
+          - { name: title, label: Stat Title, type: string }
+      - name: footer
+        label: Footer Settings
+        type: object
+        fields:
+          - { name: description, label: Footer Description, type: text }
+          - { name: quickLinksTitle, label: Quick Links Heading, type: string }
+          - name: quickLinks
+            label: Quick Links
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Link Text, type: string }
+              - { name: href, label: Link URL / Anchor, type: string }
+          - { name: serviceLinksTitle, label: Service Links Heading, type: string }
+          - name: serviceLinks
+            label: Service Links
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Link Text, type: string }
+              - { name: href, label: Link URL / Anchor, type: string }
+          - { name: copyright, label: Copyright Text, type: string }
+          - name: bottomLinks
+            label: Bottom Legal Links
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Link Text, type: string }
+              - { name: href, label: Link URL, type: string }
+
+  - name: hero
+    label: Hero Slider
+    type: file
+    path: content/hero.json
+    format: json
+    fields:
+      - name: slides
+        label: Hero Slides
+        type: object
+        list: true
+        fields:
+          - { name: badge, label: Badge Text, type: string }
+          - { name: titleLine1, label: Title Line 1, type: string }
+          - { name: titleLine2, label: Title Line 2, type: string }
+          - { name: titleHighlight, label: Title Highlight Word (Line 3), type: string }
+          - { name: description, label: Slide Description, type: text }
+          - { name: primaryButtonLabel, label: Primary Button Label, type: string }
+          - { name: primaryButtonHref, label: Primary Button Link, type: string }
+          - { name: secondaryButtonLabel, label: Secondary Button Label, type: string }
+          - { name: secondaryButtonHref, label: Secondary Button Link, type: string }
+          - { name: image, label: Slide Image, type: image }
+          - { name: imageAlt, label: Image Alt Text, type: string }
+
+  - name: about
+    label: About Section
+    type: file
+    path: content/about.json
+    format: json
+    fields:
+      - { name: sectionLabel, label: Section Label, type: string }
+      - { name: titleLine1, label: Title Line 1, type: string }
+      - { name: titleHighlight, label: Title Highlight Word, type: string }
+      - { name: image, label: About Image, type: image }
+      - { name: imageAlt, label: Image Alt Text, type: string }
+      - { name: experienceBadge, label: Floating Experience Badge (e.g. 5+), type: string }
+      - name: stats
+        label: About Highlight Stats
+        type: object
+        list: true
+        fields:
+          - { name: icon, label: FontAwesome Icon Class, type: string }
+          - { name: value, label: Stat Value (e.g. 50+), type: string }
+          - { name: label, label: Stat Label, type: string }
+      - { name: introText, label: Intro Paragraph, type: text }
+      - name: features
+        label: Feature Cards (4)
+        type: object
+        list: true
+        fields:
+          - { name: number, label: Number (e.g. 01), type: string }
+          - { name: icon, label: FontAwesome Icon Class, type: string }
+          - { name: title, label: Feature Title, type: string }
+          - { name: description, label: Feature Description, type: text }
+      - { name: ctaLabel, label: CTA Button Label, type: string }
+      - { name: ctaHref, label: CTA Button Link, type: string }
+      - { name: quote, label: Bottom Quote Text, type: text }
+
+  - name: services
+    label: Services
+    type: file
+    path: content/services.json
+    format: json
+    fields:
+      - { name: sectionLabel, label: Section Label, type: string }
+      - { name: sectionTitle, label: Section Title, type: string }
+      - { name: sectionDescription, label: Section Description, type: text }
+      - name: items
+        label: Service Cards
+        type: object
+        list: true
+        fields:
+          - { name: number, label: Number (e.g. 01), type: string }
+          - { name: dataService, label: Service Category Key, type: string }
+          - { name: icon, label: FontAwesome Icon Class, type: string }
+          - { name: title, label: Service Title, type: string }
+          - { name: description, label: Service Description, type: text }
+          - { name: image, label: Background Image, type: image }
+          - { name: imageAlt, label: Image Alt Text, type: string }
+
+  - name: projects
+    label: Featured Projects (Social Showcase)
+    type: file
+    path: content/projects.json
+    format: json
+    fields:
+      - { name: sectionLabel, label: Section Label, type: string }
+      - { name: titleLine1, label: Title Line 1, type: string }
+      - { name: titleHighlight, label: Title Highlight Word, type: string }
+      - { name: sectionDescription, label: Section Description, type: text }
+      - name: youtube
+        label: YouTube Spotlight
+        type: object
+        fields:
+          - { name: title, label: Heading, type: string }
+          - { name: subtitle, label: Subtitle, type: text }
+          - { name: channelUrl, label: Channel URL, type: string }
+          - { name: channelId, label: Channel ID (starts with UC... — enables auto-fetch latest 10 videos/shorts), type: string }
+          - { name: maxVideos, label: Max Videos to Show (default 10), type: number }
+          - { name: buttonLabel, label: Button Label, type: string }
+          - name: videos
+            label: Manual Featured YouTube Videos (optional fallback)
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Video Title, type: string }
+              - { name: url, label: YouTube Video URL (paste watch/share/shorts link), type: string }
+              - { name: embedUrl, label: Optional Direct Embed URL, type: string }
+              - { name: description, label: Short Description, type: text }
+      - name: instagram
+        label: Instagram Embed
+        type: object
+        fields:
+          - { name: title, label: Heading, type: string }
+          - { name: handle, label: Handle, type: string }
+          - { name: description, label: Description, type: text }
+          - { name: profileUrl, label: Profile URL, type: string }
+          - { name: buttonLabel, label: Button Label, type: string }
+          - name: posts
+            label: Individual Post/Reel URLs (optional — overrides profile embed)
+            type: string
+            list: true
+      - name: facebook
+        label: Facebook Card
+        type: object
+        fields:
+          - { name: title, label: Heading, type: string }
+          - { name: handle, label: Page Name, type: string }
+          - { name: description, label: Description, type: text }
+          - { name: profileUrl, label: Page URL, type: string }
+          - { name: buttonLabel, label: Button Label, type: string }
+
+  - name: testimonials
+    label: Testimonials
+    type: file
+    path: content/testimonials.json
+    format: json
+    fields:
+      - { name: sectionLabel, label: Section Label, type: string }
+      - { name: sectionTitle, label: Section Title, type: string }
+      - { name: sectionDescription, label: Section Description, type: text }
+      - name: items
+        label: Client Reviews
+        type: object
+        list: true
+        fields:
+          - { name: initials, label: Avatar Initials, type: string }
+          - { name: name, label: Client Name, type: string }
+          - { name: role, label: Client Role, type: string }
+          - { name: quote, label: Review Quote, type: text }
+          - { name: rating, label: Star Rating (1-5), type: number }
+
+  - name: why_us
+    label: Why Choose Us
+    type: file
+    path: content/why-us.json
+    format: json
+    fields:
+      - { name: sectionLabel, label: Section Label, type: string }
+      - { name: titleLine1, label: Title Line 1, type: string }
+      - { name: titleHighlight, label: Title Highlight Word, type: string }
+      - { name: sectionDescription, label: Section Description, type: text }
+      - name: strategy
+        label: Work Strategy Box
+        type: object
+        fields:
+          - { name: icon, label: FontAwesome Icon Class, type: string }
+          - { name: title, label: Strategy Title, type: string }
+          - { name: description, label: Strategy Description, type: text }
+      - name: features
+        label: Core Value Cards
+        type: object
+        list: true
+        fields:
+          - { name: number, label: Number (e.g. 01), type: string }
+          - { name: icon, label: FontAwesome Icon Class, type: string }
+          - { name: title, label: Value Title, type: string }
+          - { name: description, label: Value Description, type: text }

@@ -1,0 +1,31 @@
+{
+  "sectionLabel": "Social Showcase",
+  "titleLine1": "Our Featured",
+  "titleHighlight": "Projects",
+  "sectionDescription": "Explore our latest site walkthroughs, completed projects, and construction updates directly from YouTube, Instagram, and Facebook.",
+  "youtube": {
+    "title": "YouTube Project Walkthroughs",
+    "subtitle": "Latest site tours, structural progress, and completed home reveals.",
+    "channelUrl": "https://www.youtube.com/@svsconstructionconsultancy",
+    "channelId": "UCrOhejlpt_GJraOQd59siew",
+    "maxVideos": 9,
+    "buttonLabel": "Visit YouTube Channel",
+    "videos": []
+  },
+  "instagram": {
+    "title": "Instagram",
+    "handle": "@svs_constructions_interiors",
+    "description": "Daily site reels, interior execution, elevation designs, and finishing highlights.",
+    "profileUrl": "https://www.instagram.com/svs_constructions_interiors/",
+    "buttonLabel": "Follow on Instagram",
+    "posts": []
+  },
+  "facebook": {
+    "title": "Facebook",
+    "handle": "SVS Construction & Consultants",
+    "description": "Project announcements, client handovers, and ongoing construction updates in Madurai.",
+    "profileUrl": "https://www.facebook.com/p/SVS-construction-consultants-100063596930303/",
+    "buttonLabel": "Visit Facebook Page",
+    "posts": []
+  }
+}

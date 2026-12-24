@@ -1,0 +1,43 @@
+{
+  "slides": [
+    {
+      "badge": "We build tomorrow",
+      "titleLine1": "Crafting Quality",
+      "titleLine2": "Spaces That Define",
+      "titleHighlight": "Perfection",
+      "description": "Transform your vision into structural engineering masterpieces with SVS Construction & Consultancy. Where innovation meets precision and reliability.",
+      "primaryButtonLabel": "Explore Projects",
+      "primaryButtonHref": "#projects",
+      "secondaryButtonLabel": "Start Your Journey",
+      "secondaryButtonHref": "#contact",
+      "image": "logo.png",
+      "imageAlt": "SVS Construction Architecture"
+    },
+    {
+      "badge": "Superior Craftsmanship",
+      "titleLine1": "Building Dreams",
+      "titleLine2": "Into Lasting",
+      "titleHighlight": "Reality",
+      "description": "Experience uncompromised quality, premium engineering standards, and complete transparency in every residential and commercial project.",
+      "primaryButtonLabel": "Our Services",
+      "primaryButtonHref": "#services",
+      "secondaryButtonLabel": "Get In Touch",
+      "secondaryButtonHref": "#contact",
+      "image": "logo.png",
+      "imageAlt": "Modern Residential Construction"
+    },
+    {
+      "badge": "Engineering & Consultancy",
+      "titleLine1": "Where Vision",
+      "titleLine2": "Meets Structural",
+      "titleHighlight": "Excellence",
+      "description": "From 2D planning, structural design, to turnkey construction and legal approvals—we deliver complete peace of mind.",
+      "primaryButtonLabel": "Discover More",
+      "primaryButtonHref": "#about",
+      "secondaryButtonLabel": "Book Consultation",
+      "secondaryButtonHref": "#contact",
+      "image": "logo.png",
+      "imageAlt": "Elegant Interior Space"
+    }
+  ]
+}

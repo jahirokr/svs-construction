@@ -1,0 +1,28 @@
+{
+  "sectionLabel": "Testimonials",
+  "sectionTitle": "What Our Clients Say",
+  "sectionDescription": "Don't just take our word for it - hear from our satisfied clients",
+  "items": [
+    {
+      "initials": "RG",
+      "name": "Naveen Kumar",
+      "role": "Client",
+      "quote": "SVS Construction & Consultancy did a really good job for our home construction. From initial structural planning to the final handover, they explained every step clearly and completed the work right on schedule. The structural quality is solid and the team was transparent throughout.",
+      "rating": 5
+    },
+    {
+      "initials": "MR",
+      "name": "Deepthi Prarthana",
+      "role": "Commercial Client",
+      "quote": "SVS Construction & Consultancy delivered excellent quality for our commercial project. They assisted us seamlessly with plan approvals and structural planning. Every query was answered promptly, and material specifications were maintained impeccably.",
+      "rating": 5
+    },
+    {
+      "initials": "C",
+      "name": "Arunraj Prem",
+      "role": "Property Owner",
+      "quote": "We relied on SVS Construction for consultancy and construction execution. Their professional oversight kept our project on time and within our estimated budget. Reliable team and top-notch structural work!",
+      "rating": 5
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "siteTitle": "SVS Construction & Consultancy - We build tomorrow",
+  "brandName": "SVS Construction & Consultancy",
+  "logo": "logo.png",
+  "navLinks": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About", "href": "#about" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Testimonials", "href": "#testimonials" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "contact": {
+    "sectionLabel": "Get In Touch",
+    "sectionTitle": "Let's Discuss Your Next Project",
+    "description": "Ready to bring your construction vision to life? Contact SVS Construction & Consultancy today for professional consultation, structural planning, and site quotes.",
+    "phone": "+91 86677 69568",
+    "whatsappNumber": "918667769568",
+    "email": "SVSconstructionofficial@gmail.com",
+    "officeName": "SVS Construction & Consultancy",
+    "address": "301/1, West Masi Street, Madurai - 625001, Tamil Nadu"
+  },
+  "socialLinks": [
+    { "platform": "YouTube", "icon": "fab fa-youtube", "url": "https://www.youtube.com/@svsconstructionconsultancy" },
+    { "platform": "Instagram", "icon": "fab fa-instagram", "url": "https://www.instagram.com/svs_constructions_interiors/" },
+    { "platform": "Facebook", "icon": "fab fa-facebook-f", "url": "https://www.facebook.com/p/SVS-construction-consultants-100063596930303/" }
+  ],
+  "statsSection": [
+    { "icon": "fas fa-drafting-compass", "target": 500, "suffix": "+", "title": "Design Drawings" },
+    { "icon": "fas fa-check-circle", "target": 50, "suffix": "+", "title": "Projects Completed" },
+    { "icon": "fas fa-smile", "target": 50, "suffix": "+", "title": "Happy Clients" },
+    { "icon": "fas fa-hammer", "target": 6, "suffix": "+", "title": "Ongoing Projects" }
+  ],
+  "footer": {
+    "description": "Your trusted partner in creating structural excellence. Building quality residential, commercial, and industrial engineering solutions.",
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": [
+      { "label": "Home", "href": "#home" },
+      { "label": "About Us", "href": "#about" },
+      { "label": "Services", "href": "#services" },
+      { "label": "Projects", "href": "#projects" }
+    ],
+    "serviceLinksTitle": "Services",
+    "serviceLinks": [
+      { "label": "Residential Construction", "href": "#services" },
+      { "label": "Commercial Buildings", "href": "#services" },
+      { "label": "Corporate & Interiors", "href": "#services" },
+      { "label": "Plan & DTCP Approvals", "href": "#services" }
+    ],
+    "copyright": "© 2026 SVS Construction & Consultancy. All Rights Reserved.",
+    "bottomLinks": [
+      { "label": "Privacy Policy", "href": "#" },
+      { "label": "Terms & Conditions", "href": "#" }
+    ]
+  }
+}

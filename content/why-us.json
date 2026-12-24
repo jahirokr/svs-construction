@@ -1,0 +1,31 @@
+{
+  "sectionLabel": "Why Choose Us",
+  "titleLine1": "Our Values and",
+  "titleHighlight": "Mission",
+  "sectionDescription": "Committed to structural integrity, transparent engineering, and delivering exceptional value",
+  "strategy": {
+    "icon": "fas fa-bullseye",
+    "title": "Work Strategy",
+    "description": "To ensure uncompromised quality, we perform systematic engineering planning, structural analysis, and step-by-step project scheduling custom-tailored to our client's exact requirements and site parameters."
+  },
+  "features": [
+    {
+      "number": "01",
+      "icon": "fas fa-award",
+      "title": "Best Quality Materials",
+      "description": "We enforce strict material verification and premium RCC standards across all structural phases to ensure long-term durability."
+    },
+    {
+      "number": "02",
+      "icon": "fas fa-user-graduate",
+      "title": "Expert Engineers",
+      "description": "Our technical team brings deep expertise in structural design, civil engineering standards, and complete project oversight."
+    },
+    {
+      "number": "03",
+      "icon": "fas fa-users-cog",
+      "title": "Skilled Execution",
+      "description": "Every stage of construction is supervised by experienced site engineers and executed by skilled workforce teams."
+    }
+  ]
+}

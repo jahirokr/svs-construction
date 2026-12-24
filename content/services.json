@@ -1,0 +1,88 @@
+{
+  "sectionLabel": "Our Services",
+  "sectionTitle": "Comprehensive Construction & Consultancy Solutions",
+  "sectionDescription": "From architectural blueprints and legal approvals to turnkey civil execution and corporate interior fit-outs, SVS Construction delivers end-to-end engineering excellence.",
+  "items": [
+    {
+      "number": "01",
+      "dataService": "architectural",
+      "icon": "fas fa-pencil-ruler",
+      "title": "DESIGN & PLANNING",
+      "description": "Comprehensive 2D floor plans, architectural drafting, 3D elevation renderings, and structural engineering designs customized for residential and commercial builds.",
+      "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80",
+      "imageAlt": "Design and Planning"
+    },
+    {
+      "number": "02",
+      "dataService": "residential",
+      "icon": "fas fa-building",
+      "title": "CONSTRUCTION",
+      "description": "Full-scale civil construction managed from foundation and structural rebar framing to superstructure completion with precision engineering standards.",
+      "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&q=80",
+      "imageAlt": "Turnkey Construction"
+    },
+    {
+      "number": "03",
+      "dataService": "management",
+      "icon": "fas fa-clipboard-check",
+      "title": "QUALITY ASSURANCE & QC",
+      "description": "Strict material verification, QA/QC site testing protocols, structural safety audits, and continuous quality checks to guarantee long-term building durability.",
+      "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&q=80",
+      "imageAlt": "Quality Assurance and Quality Control"
+    },
+    {
+      "number": "04",
+      "dataService": "commercial",
+      "icon": "fas fa-briefcase",
+      "title": "CORPORATE INTERIORS",
+      "description": "Turnkey interior fit-outs for companies and corporate offices—featuring executive cabins, workstation layouts, acoustic ceilings, and glass partition systems.",
+      "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
+      "imageAlt": "Corporate Interiors"
+    },
+    {
+      "number": "05",
+      "dataService": "interior",
+      "icon": "fas fa-couch",
+      "title": "INTERIOR & EXTERIOR WORK",
+      "description": "Fine woodwork, fluted wall louvers, custom carpentry, surface-mounted LED lighting layouts, and modern exterior facade styling for residences and commercial spaces.",
+      "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80",
+      "imageAlt": "Interior and Exterior Work"
+    },
+    {
+      "number": "06",
+      "dataService": "management",
+      "icon": "fas fa-file-signature",
+      "title": "PLOT & PLAN APPROVAL",
+      "description": "Hassle-free legal processing for plot approval, municipal building plan sanctions, DTCP documentation, and statutory safety compliance clearances.",
+      "image": "https://images.unsplash.com/photo-1450133064473-71024230f91b?w=800&q=80",
+      "imageAlt": "Plot and Plan Approval"
+    },
+    {
+      "number": "07",
+      "dataService": "renovation",
+      "icon": "fas fa-hammer",
+      "title": "REMODELING & RENOVATION",
+      "description": "Transforming aging structures and outdated layouts into modern, functionally optimized spaces with structural repairs and sleek aesthetic upgrades.",
+      "image": "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=800&q=80",
+      "imageAlt": "Remodeling and Renovation"
+    },
+    {
+      "number": "08",
+      "dataService": "renovation",
+      "icon": "fas fa-wrench",
+      "title": "BUILDING MAINTENANCE",
+      "description": "Systematic building maintenance, structural health inspections, terrace waterproofing, crack treatment, and long-term facility care.",
+      "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80",
+      "imageAlt": "Building Maintenance"
+    },
+    {
+      "number": "09",
+      "dataService": "management",
+      "icon": "fas fa-handshake",
+      "title": "CONSTRUCTION CONSULTANCY",
+      "description": "Professional engineering advisory, precise BOQ cost estimation, material selection guidance, and project timeline management to prevent cost overruns.",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80",
+      "imageAlt": "Construction Consultancy"
+    }
+  ]
+}
