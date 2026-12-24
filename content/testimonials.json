@@ -4,6 +4,20 @@
   "sectionDescription": "Don't just take our word for it - hear from our satisfied clients",
   "items": [
     {
+      "initials": "M",
+      "name": "Jahir Hussain",
+      "role": "Property Owner",
+      "quote": "Building our home with SVS Constructions has been an absolute blessing. From day one, their support has been constant, patient, and transparent. Whenever we wanted to tweak a layout or adjust a detail on site, they stayed flexible and worked with us to find practical solutions without making us feel like a burden. The material quality and workmanship really show in the structure and finishing - nothing feels rushed or cut short. Best of all, the team is so friendly and genuine that it honestly feels like working with an elder brother who cares about your house as much as you do. Strongly recommend them to anyone building a home.",
+      "rating": 5
+    },
+    {
+      "initials": "C",
+      "name": "Arunraj Prem",
+      "role": "Property Owner",
+      "quote": "We relied on SVS Construction for consultancy and construction execution. Their professional oversight kept our project on time and within our estimated budget. Reliable team and top-notch structural work!",
+      "rating": 5
+    },
+    {
       "initials": "RG",
       "name": "Naveen Kumar",
       "role": "Client",
@@ -15,13 +29,6 @@
       "name": "Deepthi Prarthana",
       "role": "Commercial Client",
       "quote": "SVS Construction & Consultancy delivered excellent quality for our commercial project. They assisted us seamlessly with plan approvals and structural planning. Every query was answered promptly, and material specifications were maintained impeccably.",
-      "rating": 5
-    },
-    {
-      "initials": "C",
-      "name": "Arunraj Prem",
-      "role": "Property Owner",
-      "quote": "We relied on SVS Construction for consultancy and construction execution. Their professional oversight kept our project on time and within our estimated budget. Reliable team and top-notch structural work!",
       "rating": 5
     }
   ]
